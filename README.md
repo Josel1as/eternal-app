@@ -15,8 +15,12 @@ original.
 Si tenías una versión anterior, no la desinstales: el instalador nuevo la quita solo.
 
 La app **se actualiza sola**: cuando sale una versión nueva la baja, revisa que sea la original (su huella
-SHA-256 tiene que ser la que da el servidor de Eternal) y arriba aparece el botón **Actualizar**. Si no lo
-tocas, se instala cuando cierras Eternal.
+SHA-256 tiene que ser la que da el servidor de Eternal) y te llega la notificación **Eternal X está lista**,
+con el botón **Instalar** (también en la campana y como aviso de Windows). Si no la tocas, se instala cuando
+cierras Eternal.
+
+Lo de adentro (chat, tareas, diseños, el buscador…) viene de la página de Eternal: cuando cambia, la app lo
+avisa con **Actualizar** y, si no la estás mirando, se pone al día sola. Para eso no hay que bajar nada.
 
 ## Revisar que el archivo es el original
 
